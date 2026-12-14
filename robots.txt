@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# [PREENCHER] trocar pelo domínio final
+Sitemap: https://[PREENCHER-DOMINIO]/sitemap.xml

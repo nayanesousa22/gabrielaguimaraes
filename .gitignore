@@ -1,0 +1,8 @@
+# Documentos internos de briefing e copy
+*.pdf
+*.docx
+~$*
+
+# Sistema
+.DS_Store
+Thumbs.db
